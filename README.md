@@ -21,7 +21,7 @@ Guía rápida y ejemplos en Python para configurar y programar el robot móvil T
 | 05 | [Encoders](Tiki-Mini_Robotica/05_Encoders_basico.ipynb) | Velocidad de rueda y odometría |
 | 06 | [IMU](Tiki-Mini_Robotica/06_IMU_basico.ipynb) | Orientación, control P y filtrado |
 | 07 | [Visión artificial](Tiki-Mini_Robotica/07_Vision_artificial.ipynb) | Seguimiento de color y códigos QR |
-| 08 | [Máquina de estados](Tiki-Mini_Robotica/09_Maquina_de_estados.ipynb) | Evasión de obstáculos con LiDAR |
+| 08 | [Máquina de estados](Tiki-Mini_Robotica/08_Maquina_de_estados.ipynb) | Evasión de obstáculos con LiDAR |
 
 Se recomienda seguirlos en orden: cada uno da por conocidos los conceptos anteriores.
 
